@@ -5,14 +5,17 @@ Motivation to pursue this project stems from my personal experience working in g
 
 My interests also lay in questioning what extractive data collection may look like structurally. This project aims to begin looking at that through the lens of intangible heritage data. 
 ## Workflow 
-
+This workflow includes using both Python and OpenRefine to clean csv files relating to the intangible heritage datasets. Furthermore, it incorporates the use of pandas, matplotlib.pyplot and seaborn python libraries to visualize and analyze the data at hand.  
 ## Further Uses 
 This projects poses a small sample of data to begin looking at structure and data extraction, specifically looking at intangible heritage data. This workflow could be reapplied to possibly collate other types of data between large and grass roots entities. I believe it also could be done on larger scales in an attempt to look at even larger structural inequalities. This exploratory code is meant to be applied at larger scales and in possibly more complex scenarios.
 
 ## Files List
-final-unescodata.ipynb:
+final-unescodata.ipynb: This python code focuses on cleaning and analyzing the UNESCO Datahub API Intangible Heritage datasets. 
 
-final-liavhdata.ipynb:
+final-liavhdata.ipynb: This python code focuses on cleaning and analyzing LIAVH grassroots datasets.
 
-final-UNESCOintangible.csv:
+final-UNESCOintangible.csv: This is the finalized csv file relating to UNESCO Datahub API Intangible Heritage. Specifically, it is the dataset used in the visualizations of the data at hand.
 
+final-LIAVHintangible-artifacts.csv: This is an in-process csv file that was used while processing and looking closer at LIAVH's intangible data in relation to artifacts. It is also the dataset that will be looked at in conjuction with the LIAVH reclassified artifacts datasets. 
+
+final-LIAVHintangible-artifacts_reclassified.csv: This is a finalized process csv used while looking at LIAVH intangible data- it shows the ways that critical archaeology processes were used to rethink classification of intangible heritage and artifacts. It is also the dataset that will be looked at in conjuction with the LIAVH processing artifacts datasets. 
