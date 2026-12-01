@@ -7,7 +7,12 @@ My interests also lay in questioning what extractive data collection may look li
 ## Workflow 
 
 ## Further Uses 
+This projects poses a small sample of data to begin looking at structure and data extraction, specifically looking at intangible heritage data. This workflow could be reapplied to possibly collate other types of data between large and grass roots entities. I believe it also could be done on larger scales in an attempt to look at even larger structural inequalities. This exploratory code is meant to be applied at larger scales and in possibly more complex scenarios/
 
 ## Files List
 final-unescodata.ipynb:
+
 final-liavhdata.ipynb:
+
+final-UNESCOintangible.csv:
+
