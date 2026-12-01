@@ -3,7 +3,7 @@ This project an exploration and comparison of the way that two different cultura
 ## Rationale Statement
 Motivation to pursue this project stems from my personal experience working in grass roots cultural heritage organization. This workflow aids in the beginning of other research questions I am posing that critically analyzes the structure of institutional data, one of my main questions being the following: What can an analysis of the inner structures of data tell us about the missions of and cultural heritage practices of cultural heritage organizations? Beginning with the example of intangible heritage data for this project will open up more possible and discernible questions for the future of this work. 
 
-My interests also lay in questioning what extractive data collection may look like structurally. This project aims to begin looking at that through the lens of intangible heritage data. 
+My interests also lay in questioning what extractive data collection may look like structurally. This project aims to begin looking at that through the lens of intangible heritage data, and exploring the ways to map this type of qualitative data in Python.
 ## Workflow 
 This workflow includes using both Python and OpenRefine to clean csv files relating to the intangible heritage datasets. Furthermore, it incorporates the use of pandaslibrary to visualize and analyze the data at hand.  
 ## Further Uses 
