@@ -19,3 +19,7 @@ final-UNESCOintangible.csv: This is the finalized csv file relating to UNESCO Da
 final-LIAVHintangible-artifacts.csv: This is an in-process csv file that was used while processing and looking closer at LIAVH's intangible data in relation to artifacts. It is also the dataset that will be looked at in conjuction with the LIAVH reclassified artifacts datasets. 
 
 final-LIAVHintangible-artifacts_reclassified.csv: This is a finalized process csv used while looking at LIAVH intangible data- it shows the ways that critical archaeology processes were used to rethink classification of intangible heritage and artifacts. It is also the dataset that will be looked at in conjuction with the LIAVH processing artifacts datasets. 
+
+final-networkx-LIAVH.ipynb:
+
+final-networkx-UNESCO.ipynb: 
