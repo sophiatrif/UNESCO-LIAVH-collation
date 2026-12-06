@@ -1,4 +1,4 @@
-# UNESCO-LIAVH-Collation
+# Intangible Heritage Data Structure Study at UNESCO and the Laboratory for Integrated Archaeological Visualization and Heritage (LIAVH)
 This project an exploration and comparison of the way that two different cultural heritage organizations represent and manage intangible heritage data. Specifically, this work focuses on comparing and contrasting grass roots data from LIAVH (The Laboratory for Integrated Archaeological Visualization &amp; Heritage) to that from the UNESCO Datahub API.
 ## Rationale Statement
 Motivation to pursue this project stems from my personal experience working in grass roots cultural heritage organization. This workflow aids in the beginning of other research questions I am posing that critically analyzes the structure of institutional data, one of my main questions being the following: What can an analysis of the inner structures of data tell us about the missions of and cultural heritage practices of cultural heritage organizations? Beginning with the example of intangible heritage data for this project will open up more possible and discernible questions for the future of this work. 
