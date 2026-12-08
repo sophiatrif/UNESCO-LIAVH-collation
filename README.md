@@ -23,6 +23,6 @@ final-unescodata.ipynb: This python code focuses on cleaning and analyzing the U
 
 final-liavhdata.ipynb: This python code focuses on cleaning qand analyzing LIAVH grassroots datasets.
 
-final-networkx-LIAVH.ipynb: This notebook shows my exploration of using networkx (and pandas) to visualize my data, and the networks that I was able to produce because of this exploration.
+final-networkx-LIAVH.ipynb: This notebook shows my exploration of using pandas to visualize my data, and the networks that I was able to produce because of this exploration.
 
 final-networkx-UNESCO.ipynb: This notebook shows my exploration of using networkx (and pandas) to visualize my data, and the networks that I was able to produce because of this exploration.
