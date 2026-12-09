@@ -4,7 +4,7 @@ This project an exploration and comparison of the way that two different cultura
 ## Rationale Statement
 Motivation to pursue this project stems from my personal experience working in grass roots cultural heritage organization. This workflow aids in the beginning of other research questions I am posing that critically analyzes the structure of institutional data, one of my main questions being the following: What can an analysis of the inner structures of data tell us about the missions of and cultural heritage practices of cultural heritage organizations? Beginning with the example of intangible heritage data for this project will open up more possible and discernible questions for the future of this work. 
 
-My interests also lay in questioning what extractive data collection may look like structurally. This project aims to begin looking at that through the lens of intangible heritage data, and exploring the ways to map this type of qualitative data in Python.
+My interests also lay in questioning what extractive data collection may look like structurally. This project aims to begin looking at that through the lens of intangible heritage data, and exploring the ways to map this type of qualitative data in Python. This project also became an exploration into networkx and the ways in which I was able to use it for my project.
 
 ## Workflow 
 This workflow includes using both Python and OpenRefine to clean csv files relating to the intangible heritage datasets. Furthermore, it incorporates the use of pandas and networkx libraries on Python to visualize and analyze the data at hand.  
@@ -26,3 +26,5 @@ final-liavhdata.ipynb: This python code focuses on cleaning qand analyzing LIAVH
 final-networkx-LIAVH.ipynb: This notebook shows my exploration of using pandas to visualize my data, and the networks that I was able to produce because of this exploration.
 
 final-networkx-UNESCO.ipynb: This notebook shows my exploration of using networkx (and pandas) to visualize my data, and the networks that I was able to produce because of this exploration.
+
+Stages of UNESCO graph jpegs 1-8, LIAVH dataset visualization jpegs 1-2: These sets of images are supposed to be used in representing the process of using networkx in my project to create these graphs. 
